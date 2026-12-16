@@ -1,0 +1,8 @@
+{
+  "id": "zcord.message-logger",
+  "name": "Message Logger",
+  "version": "1.0.0",
+  "description": "Keeps deleted messages in the chat (red, marked deleted) and records edit history.",
+  "authors": [{ "name": "ZCord" }],
+  "main": "index.js"
+}
