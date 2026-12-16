@@ -1,4 +1,4 @@
-// Message Logger: swallows MESSAGE_DELETE so the message stays in the store, then tints its row.
+// Message Logger: drops MESSAGE_DELETE at Discord's dispatcher so the message stays in the store, then tints its row.
 const { patcher, metro, storage, logger, timers, React, ReactNative } = zcord;
 
 const LOG_LIMIT = 500;
@@ -52,28 +52,44 @@ function keepDeleted(MessageStore, Dispatcher, channelId, id) {
   return true;
 }
 
-function interceptDispatch(MessageStore, Dispatcher) {
-  patcher.instead(Dispatcher, 'dispatch', (args, next) => {
-    const action = args[0];
-    if (!action || typeof action.type !== 'string') return next(...args);
+function recordEdit(MessageStore, next) {
+  const previous = MessageStore.getMessage(next.channel_id, next.id);
+  if (!previous || typeof next.content !== 'string' || next.content === previous.content || deleted.has(next.id)) return;
+  const list = edits.get(next.id) || [];
+  list.push({ content: previous.content || '', at: next.edited_timestamp });
+  edits.set(next.id, list);
+  save();
+}
+
+// Discord's dispatcher runs every entry of _interceptors before any store; a true return drops the action.
+let interceptor = null;
+let interceptedBy = null;
+
+function intercept(MessageStore, Dispatcher) {
+  interceptor = (action) => {
+    if (!action || typeof action.type !== 'string') return false;
     if (action.type === 'MESSAGE_DELETE') {
-      if (action.id && action.channelId && keepDeleted(MessageStore, Dispatcher, action.channelId, action.id)) return undefined;
-    } else if (action.type === 'MESSAGE_DELETE_BULK' && Array.isArray(action.ids)) {
-      const passing = action.ids.filter((id) => !keepDeleted(MessageStore, Dispatcher, action.channelId, id));
-      if (!passing.length) return undefined;
-      action.ids = passing;
-    } else if (action.type === 'MESSAGE_UPDATE' && action.message && action.message.id && action.message.edited_timestamp) {
-      const next_ = action.message;
-      const previous = MessageStore.getMessage(next_.channel_id, next_.id);
-      if (previous && typeof next_.content === 'string' && next_.content !== previous.content && !deleted.has(next_.id)) {
-        const list = edits.get(next_.id) || [];
-        list.push({ content: previous.content || '', at: next_.edited_timestamp });
-        edits.set(next_.id, list);
-        save();
-      }
+      return !!(action.id && action.channelId) && keepDeleted(MessageStore, Dispatcher, action.channelId, action.id);
     }
-    return next(...args);
-  });
+    if (action.type === 'MESSAGE_DELETE_BULK' && action.channelId && Array.isArray(action.ids)) {
+      const passing = action.ids.filter((id) => !keepDeleted(MessageStore, Dispatcher, action.channelId, id));
+      if (!passing.length) return true;
+      action.ids = passing;
+      return false;
+    }
+    if (action.type === 'MESSAGE_UPDATE' && action.message && action.message.id && action.message.edited_timestamp) recordEdit(MessageStore, action.message);
+    return false;
+  };
+  Dispatcher.addInterceptor(interceptor);
+  interceptedBy = Dispatcher;
+}
+
+function unintercept() {
+  const list = interceptedBy && interceptedBy._interceptors;
+  const at = Array.isArray(list) ? list.indexOf(interceptor) : -1;
+  if (at >= 0) list.splice(at, 1);
+  interceptor = null;
+  interceptedBy = null;
 }
 
 function decorate(row) {
@@ -81,7 +97,8 @@ function decorate(row) {
   if (!message || !message.id || !deleted.has(message.id)) return;
   const { processColor } = ReactNative;
   if (typeof processColor === 'function') message.textColor = processColor(DELETED_COLOR);
-  message.ephemeralIndication = { content: [{ type: 'text', content: 'Message deleted' }] };
+  // the shape Discord's own EphemeralIndication rows use
+  message.ephemeralIndication = { content: [{ type: 'text', content: 'Message deleted' }], helpArticleLink: null, helpButtonAccessibilityLabel: null };
 }
 
 function patchRows() {
@@ -135,9 +152,7 @@ function SettingsPage() {
 module.exports = {
   start() {
     load();
-    const isDispatcher = (m) => m && typeof m.dispatch === 'function' && typeof m.subscribe === 'function' && typeof m.unsubscribe === 'function';
-    // Discord's real dispatcher carries its interceptor list; prefer it over look-alikes
-    const Dispatcher = metro.find((m) => isDispatcher(m) && '_interceptors' in m) || metro.find(isDispatcher);
+    const Dispatcher = metro.find((m) => m && typeof m.dispatch === 'function' && typeof m.addInterceptor === 'function' && Array.isArray(m._interceptors));
     const MessageStore = metro.findByStoreName('MessageStore');
     if (!Dispatcher || !MessageStore) {
       logger.warn('skipped: dispatcher or MessageStore not found');
@@ -150,10 +165,11 @@ module.exports = {
         if (typeof args[1] === 'string') ownDeletes.add(args[1]);
       });
     }
-    interceptDispatch(MessageStore, Dispatcher);
+    intercept(MessageStore, Dispatcher);
     logger.log('started; kept', deleted.size);
   },
   stop() {
+    unintercept();
     redraw.clear();
     ownDeletes.clear();
   },
