@@ -135,7 +135,9 @@ function SettingsPage() {
 module.exports = {
   start() {
     load();
-    const Dispatcher = metro.findByProps('dispatch', 'subscribe', 'unsubscribe');
+    const isDispatcher = (m) => m && typeof m.dispatch === 'function' && typeof m.subscribe === 'function' && typeof m.unsubscribe === 'function';
+    // Discord's real dispatcher carries its interceptor list; prefer it over look-alikes
+    const Dispatcher = metro.find((m) => isDispatcher(m) && '_interceptors' in m) || metro.find(isDispatcher);
     const MessageStore = metro.findByStoreName('MessageStore');
     if (!Dispatcher || !MessageStore) {
       logger.warn('skipped: dispatcher or MessageStore not found');
