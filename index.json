@@ -1,0 +1,29 @@
+{
+  "pin": "3596266058f8bef1c434b73c54374f0bd2fe57cd",
+  "plugins": [
+    {
+      "id": "unbound.clear-urls",
+      "name": "Clear URLs",
+      "version": "1.0.7",
+      "description": "Removes tracking garbage from URLs before you send them.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.clear-urls/manifest.json",
+      "sha256": "05b66473ce3fa312397c8c41699c1164b671881ae8b061c2be568c90e6039bb5"
+    },
+    {
+      "id": "unbound.call-join-confirmation",
+      "name": "Call Join Confirmation",
+      "version": "1.0.2",
+      "description": "Asks before you join a voice channel or start a call, so a stray tap doesn't put you in one.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.call-join-confirmation/manifest.json",
+      "sha256": "ffe814fb39904b5ba1c14f566be9c831bf19a23e35b1d816e696213f7daa9cc5"
+    },
+    {
+      "id": "unbound.always-animate",
+      "name": "Always Animate",
+      "version": "1.0.7",
+      "description": "Animates anything that can be animated: avatars, decorations, nameplates, profile effects, server icons, emojis, stickers and GIFs.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.always-animate/manifest.json",
+      "sha256": "a1c69adb972ec537a9e5e96e5bb517e42b3903aca2e270bdc54b46d19a9fc8c0"
+    }
+  ]
+}

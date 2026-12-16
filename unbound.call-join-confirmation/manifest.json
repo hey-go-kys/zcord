@@ -1,0 +1,14 @@
+{
+  "id": "unbound.call-join-confirmation",
+  "name": "Call Join Confirmation",
+  "description": "Asks before you join a voice channel or start a call, so a stray tap doesn't put you in one.",
+  "version": "1.0.2",
+  "authors": [
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/call-join-confirmation"
+}

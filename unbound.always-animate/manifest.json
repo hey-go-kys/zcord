@@ -1,0 +1,17 @@
+{
+  "id": "unbound.always-animate",
+  "name": "Always Animate",
+  "description": "Animates anything that can be animated: avatars, decorations, nameplates, profile effects, server icons, emojis, stickers and GIFs.",
+  "version": "1.0.7",
+  "authors": [
+    {
+      "name": "Fiery"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/always-animate"
+}
