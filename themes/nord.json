@@ -1,0 +1,180 @@
+{
+  "name": "Nord",
+  "authors": [
+    {
+      "name": "ZCord"
+    }
+  ],
+  "description": "Cool arctic blue-grey",
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#2a303c",
+      "#2a303c"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#2a303c",
+      "#2a303c"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#2a303c",
+      "#2a303c"
+    ],
+    "CHAT_BACKGROUND": [
+      "#2a303c",
+      "#2a303c"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#2a303c",
+      "#2a303c"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#2e3440",
+      "#2e3440"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#2e3440",
+      "#2e3440"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#2e3440",
+      "#2e3440"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#2e3440",
+      "#2e3440"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#242933",
+      "#242933"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#242933",
+      "#242933"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#242933",
+      "#242933"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#242933",
+      "#242933"
+    ],
+    "BG_BACKDROP": [
+      "#242933",
+      "#242933"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#3b4252",
+      "#3b4252"
+    ],
+    "TEXT_NORMAL": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "TEXT_DEFAULT": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "HEADER_PRIMARY": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "CHANNEL_ICON": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "CONTROL_ICON_ONLY_ICON_DEFAULT": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "CHAT_INPUT_ICON_DEFAULT_TINT": [
+      "#e5e9f0",
+      "#e5e9f0"
+    ],
+    "TEXT_STRONG": [
+      "#eceff4",
+      "#eceff4"
+    ],
+    "TEXT_MUTED": [
+      "#8d96a8",
+      "#8d96a8"
+    ],
+    "HEADER_SECONDARY": [
+      "#8d96a8",
+      "#8d96a8"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#8d96a8",
+      "#8d96a8"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#8d96a8",
+      "#8d96a8"
+    ],
+    "TEXT_SUBTLE": [
+      "#8d96a8",
+      "#8d96a8"
+    ],
+    "TEXT_LINK": [
+      "#88c0d0",
+      "#88c0d0"
+    ],
+    "BG_BRAND": [
+      "#81a1c1",
+      "#81a1c1"
+    ],
+    "TEXT_BRAND": [
+      "#81a1c1",
+      "#81a1c1"
+    ],
+    "BUTTON_BACKGROUND_BRAND": [
+      "#81a1c1",
+      "#81a1c1"
+    ]
+  },
+  "rawColors": {}
+}

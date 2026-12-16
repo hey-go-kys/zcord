@@ -1,0 +1,27 @@
+{
+  "name": "Fira Sans",
+  "description": "Sharp, highly legible",
+  "license": "SIL Open Font License 1.1",
+  "main": {
+    "ggsans-Normal": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Regular.ttf",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Regular.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Medium.ttf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Medium.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-SemiBold.ttf",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-SemiBold.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Bold.ttf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Bold.ttf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-ExtraBold.ttf",
+    "NotoSans-ExtraBold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-ExtraBold.ttf",
+    "ggsans-NormalItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Italic.ttf",
+    "NotoSans-NormalItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-Italic.ttf",
+    "ggsans-MediumItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-MediumItalic.ttf",
+    "NotoSans-MediumItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-MediumItalic.ttf",
+    "ggsans-SemiboldItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-SemiBoldItalic.ttf",
+    "NotoSans-SemiboldItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-SemiBoldItalic.ttf",
+    "ggsans-BoldItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-BoldItalic.ttf",
+    "NotoSans-BoldItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-BoldItalic.ttf",
+    "ggsans-ExtraBoldItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-ExtraBoldItalic.ttf",
+    "NotoSans-ExtraBoldItalic": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/firasans/FiraSans-ExtraBoldItalic.ttf"
+  }
+}

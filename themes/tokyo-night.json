@@ -1,0 +1,180 @@
+{
+  "name": "Tokyo Night",
+  "authors": [
+    {
+      "name": "ZCord"
+    }
+  ],
+  "description": "Deep navy city lights",
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#1a1b26",
+      "#1a1b26"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#1a1b26",
+      "#1a1b26"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#1a1b26",
+      "#1a1b26"
+    ],
+    "CHAT_BACKGROUND": [
+      "#1a1b26",
+      "#1a1b26"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#1a1b26",
+      "#1a1b26"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#1f2335",
+      "#1f2335"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#1f2335",
+      "#1f2335"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#1f2335",
+      "#1f2335"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#1f2335",
+      "#1f2335"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#16161e",
+      "#16161e"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#16161e",
+      "#16161e"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#16161e",
+      "#16161e"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#16161e",
+      "#16161e"
+    ],
+    "BG_BACKDROP": [
+      "#16161e",
+      "#16161e"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#292e42",
+      "#292e42"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#292e42",
+      "#292e42"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#292e42",
+      "#292e42"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#292e42",
+      "#292e42"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#292e42",
+      "#292e42"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#292e42",
+      "#292e42"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#292e42",
+      "#292e42"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#292e42",
+      "#292e42"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#292e42",
+      "#292e42"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#292e42",
+      "#292e42"
+    ],
+    "TEXT_NORMAL": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "TEXT_DEFAULT": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "HEADER_PRIMARY": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "CHANNEL_ICON": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "CONTROL_ICON_ONLY_ICON_DEFAULT": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "CHAT_INPUT_ICON_DEFAULT_TINT": [
+      "#c0caf5",
+      "#c0caf5"
+    ],
+    "TEXT_STRONG": [
+      "#ffffff",
+      "#ffffff"
+    ],
+    "TEXT_MUTED": [
+      "#7982a9",
+      "#7982a9"
+    ],
+    "HEADER_SECONDARY": [
+      "#7982a9",
+      "#7982a9"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#7982a9",
+      "#7982a9"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#7982a9",
+      "#7982a9"
+    ],
+    "TEXT_SUBTLE": [
+      "#7982a9",
+      "#7982a9"
+    ],
+    "TEXT_LINK": [
+      "#7dcfff",
+      "#7dcfff"
+    ],
+    "BG_BRAND": [
+      "#7aa2f7",
+      "#7aa2f7"
+    ],
+    "TEXT_BRAND": [
+      "#7aa2f7",
+      "#7aa2f7"
+    ],
+    "BUTTON_BACKGROUND_BRAND": [
+      "#7aa2f7",
+      "#7aa2f7"
+    ]
+  },
+  "rawColors": {}
+}

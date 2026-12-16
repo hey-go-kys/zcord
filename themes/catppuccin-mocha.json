@@ -1,0 +1,180 @@
+{
+  "name": "Catppuccin Mocha",
+  "authors": [
+    {
+      "name": "ZCord"
+    }
+  ],
+  "description": "Soft warm dark with pastel accents",
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#181825",
+      "#181825"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#181825",
+      "#181825"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#181825",
+      "#181825"
+    ],
+    "CHAT_BACKGROUND": [
+      "#181825",
+      "#181825"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#181825",
+      "#181825"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#1e1e2e",
+      "#1e1e2e"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#1e1e2e",
+      "#1e1e2e"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#1e1e2e",
+      "#1e1e2e"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#1e1e2e",
+      "#1e1e2e"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#11111b",
+      "#11111b"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#11111b",
+      "#11111b"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#11111b",
+      "#11111b"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#11111b",
+      "#11111b"
+    ],
+    "BG_BACKDROP": [
+      "#11111b",
+      "#11111b"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#313244",
+      "#313244"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#313244",
+      "#313244"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#313244",
+      "#313244"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#313244",
+      "#313244"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#313244",
+      "#313244"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#313244",
+      "#313244"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#313244",
+      "#313244"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#313244",
+      "#313244"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#313244",
+      "#313244"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#313244",
+      "#313244"
+    ],
+    "TEXT_NORMAL": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "TEXT_DEFAULT": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "HEADER_PRIMARY": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "CHANNEL_ICON": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "CONTROL_ICON_ONLY_ICON_DEFAULT": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "CHAT_INPUT_ICON_DEFAULT_TINT": [
+      "#cdd6f4",
+      "#cdd6f4"
+    ],
+    "TEXT_STRONG": [
+      "#ffffff",
+      "#ffffff"
+    ],
+    "TEXT_MUTED": [
+      "#9399b2",
+      "#9399b2"
+    ],
+    "HEADER_SECONDARY": [
+      "#9399b2",
+      "#9399b2"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#9399b2",
+      "#9399b2"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#9399b2",
+      "#9399b2"
+    ],
+    "TEXT_SUBTLE": [
+      "#9399b2",
+      "#9399b2"
+    ],
+    "TEXT_LINK": [
+      "#89b4fa",
+      "#89b4fa"
+    ],
+    "BG_BRAND": [
+      "#cba6f7",
+      "#cba6f7"
+    ],
+    "TEXT_BRAND": [
+      "#cba6f7",
+      "#cba6f7"
+    ],
+    "BUTTON_BACKGROUND_BRAND": [
+      "#cba6f7",
+      "#cba6f7"
+    ]
+  },
+  "rawColors": {}
+}

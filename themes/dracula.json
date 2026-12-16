@@ -1,0 +1,180 @@
+{
+  "name": "Dracula",
+  "authors": [
+    {
+      "name": "ZCord"
+    }
+  ],
+  "description": "Dark purple with pink and cyan highlights",
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#232532",
+      "#232532"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#232532",
+      "#232532"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#232532",
+      "#232532"
+    ],
+    "CHAT_BACKGROUND": [
+      "#232532",
+      "#232532"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#232532",
+      "#232532"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#282a36",
+      "#282a36"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#282a36",
+      "#282a36"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#282a36",
+      "#282a36"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#282a36",
+      "#282a36"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#1e1f29",
+      "#1e1f29"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#1e1f29",
+      "#1e1f29"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#1e1f29",
+      "#1e1f29"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#1e1f29",
+      "#1e1f29"
+    ],
+    "BG_BACKDROP": [
+      "#1e1f29",
+      "#1e1f29"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#343746",
+      "#343746"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#343746",
+      "#343746"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#343746",
+      "#343746"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#343746",
+      "#343746"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#343746",
+      "#343746"
+    ],
+    "BG_SURFACE_OVERLAY": [
+      "#343746",
+      "#343746"
+    ],
+    "BG_SURFACE_OVERLAY_TMP": [
+      "#343746",
+      "#343746"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#343746",
+      "#343746"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#343746",
+      "#343746"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#343746",
+      "#343746"
+    ],
+    "TEXT_NORMAL": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "TEXT_DEFAULT": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "HEADER_PRIMARY": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "CHANNEL_ICON": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "CONTROL_ICON_ONLY_ICON_DEFAULT": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "CHAT_INPUT_ICON_DEFAULT_TINT": [
+      "#f8f8f2",
+      "#f8f8f2"
+    ],
+    "TEXT_STRONG": [
+      "#ffffff",
+      "#ffffff"
+    ],
+    "TEXT_MUTED": [
+      "#8f93b3",
+      "#8f93b3"
+    ],
+    "HEADER_SECONDARY": [
+      "#8f93b3",
+      "#8f93b3"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#8f93b3",
+      "#8f93b3"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#8f93b3",
+      "#8f93b3"
+    ],
+    "TEXT_SUBTLE": [
+      "#8f93b3",
+      "#8f93b3"
+    ],
+    "TEXT_LINK": [
+      "#8be9fd",
+      "#8be9fd"
+    ],
+    "BG_BRAND": [
+      "#bd93f9",
+      "#bd93f9"
+    ],
+    "TEXT_BRAND": [
+      "#bd93f9",
+      "#bd93f9"
+    ],
+    "BUTTON_BACKGROUND_BRAND": [
+      "#bd93f9",
+      "#bd93f9"
+    ]
+  },
+  "rawColors": {}
+}

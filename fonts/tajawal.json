@@ -1,0 +1,17 @@
+{
+  "name": "Tajawal",
+  "description": "Arabic and Latin, modern",
+  "license": "SIL Open Font License 1.1",
+  "main": {
+    "ggsans-Normal": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Regular.ttf",
+    "NotoSans-Normal": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Regular.ttf",
+    "ggsans-Medium": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Medium.ttf",
+    "NotoSans-Medium": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Medium.ttf",
+    "ggsans-Semibold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Bold.ttf",
+    "NotoSans-Semibold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Bold.ttf",
+    "ggsans-Bold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Bold.ttf",
+    "NotoSans-Bold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-Bold.ttf",
+    "ggsans-ExtraBold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-ExtraBold.ttf",
+    "NotoSans-ExtraBold": "https://raw.githubusercontent.com/google/fonts/99c71a05dd6b9e1224bd42d3ecef52ad91f72f65/ofl/tajawal/Tajawal-ExtraBold.ttf"
+  }
+}
