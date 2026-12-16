@@ -1,0 +1,23 @@
+{
+  "id": "unbound.declutter",
+  "name": "Declutter",
+  "description": "Hides buttons, upsells and profile decorations you never use: gift and call buttons, Quests, Nitro, avatar decorations, server tags and more.",
+  "version": "1.0.8",
+  "authors": [
+    {
+      "name": "Benjii"
+    },
+    {
+      "name": "kmmiio99o"
+    },
+    {
+      "name": "ssense"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/declutter"
+}

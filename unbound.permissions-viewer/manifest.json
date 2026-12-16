@@ -1,0 +1,20 @@
+{
+  "id": "unbound.permissions-viewer",
+  "name": "Permissions Viewer",
+  "description": "View the permissions a member or channel has, and the roles of a server.",
+  "version": "1.0.10",
+  "authors": [
+    {
+      "name": "Nuckyz"
+    },
+    {
+      "name": "V"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/permissions-viewer"
+}

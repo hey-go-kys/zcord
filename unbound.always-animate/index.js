@@ -81,6 +81,8 @@ var settings_default = (0, import_schema.defineSettings)({
 // zc-virtual:@unbound-app/settings
 var import_runtime = require("@unbound-app/runtime");
 var settings = (0, import_runtime.makeSettings)("unbound.always-animate", settings_default);
+var useSetting = (0, import_runtime.makeUseSetting)(settings);
+var resetSettings = (0, import_runtime.makeResetSettings)(settings);
 
 // unbound:packages/plugins-shared/src/settings/while-enabled.ts
 var import_storage = require("@unbound-app/api/storage");
@@ -471,10 +473,12 @@ var en_US_default = {
 
 // zc-virtual:@unbound-app/i18n
 var import_runtime2 = require("@unbound-app/runtime");
-var r = (0, import_runtime2.makeMessages)(en_US_default);
+var r = (0, import_runtime2.makeMessages)(en_US_default, "unbound.always-animate");
 var messages = r.messages;
 var format = r.format;
+var useMessages = r.useMessages;
 
 // zc-virtual:zc-entry:always-animate
 var import_runtime3 = require("@unbound-app/runtime");
-var SettingsPanel = (0, import_runtime3.makeSettingsPanel)(settings, settings_default, messages);
+var actions = {};
+var SettingsPanel = (0, import_runtime3.makeSettingsPanel)(settings, settings_default, messages, actions);

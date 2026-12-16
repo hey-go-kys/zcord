@@ -1,0 +1,17 @@
+{
+  "id": "unbound.quick-delete",
+  "name": "Quick Delete",
+  "description": "Deletes messages straight away, without the confirmation.",
+  "version": "1.0.1",
+  "authors": [
+    {
+      "name": "The Sun"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/quick-delete"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "unbound.voice-chat-utils",
+  "name": "Voice Chat Utils",
+  "description": "Disconnects, mutes, deafens or moves everyone in a voice channel at once, from the channel's long-press menu, when you have the permissions.",
+  "version": "1.0.3",
+  "authors": [
+    {
+      "name": "D3SOX"
+    },
+    {
+      "name": "nickwoah"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/voice-chat-utils"
+}

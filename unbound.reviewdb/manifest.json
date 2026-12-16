@@ -1,0 +1,20 @@
+{
+  "id": "unbound.reviewdb",
+  "name": "ReviewDB",
+  "description": "Leave reviews on other users' profiles and see what others think of you.",
+  "version": "2.2.5",
+  "authors": [
+    {
+      "name": "mantikafasi"
+    },
+    {
+      "name": "V"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/reviewdb"
+}

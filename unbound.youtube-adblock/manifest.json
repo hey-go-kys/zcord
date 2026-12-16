@@ -1,0 +1,20 @@
+{
+  "id": "unbound.youtube-adblock",
+  "name": "Youtube Adblock",
+  "description": "Blocks ads in YouTube videos played inside Discord and in the Watch Together activity, using AdGuard's YouTube ad blocker.",
+  "version": "1.0.2",
+  "authors": [
+    {
+      "name": "lillith <3"
+    },
+    {
+      "name": "V"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/youtube-adblock"
+}

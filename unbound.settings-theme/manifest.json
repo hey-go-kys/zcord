@@ -1,0 +1,14 @@
+{
+  "id": "unbound.settings-theme",
+  "name": "Settings Theme",
+  "description": "Shows your Nitro or custom app theme behind User Settings and every page in it, which Discord leaves plain.",
+  "version": "1.0.4",
+  "authors": [
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/settings-theme"
+}

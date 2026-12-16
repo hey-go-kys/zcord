@@ -1,0 +1,26 @@
+{
+  "id": "unbound.platform-indicators",
+  "name": "Platform Indicators",
+  "description": "Shows which platforms users are online on, such as desktop, mobile, web, console or VR, in the member list, profiles and messages.",
+  "version": "1.1.2",
+  "authors": [
+    {
+      "name": "kemo"
+    },
+    {
+      "name": "sunnie"
+    },
+    {
+      "name": "Nuckyz"
+    },
+    {
+      "name": "V"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/platform-indicators"
+}

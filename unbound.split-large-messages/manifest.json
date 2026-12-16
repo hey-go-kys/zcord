@@ -1,0 +1,20 @@
+{
+  "id": "unbound.split-large-messages",
+  "name": "Split Large Messages",
+  "description": "Sends messages over the length limit as several messages instead of refusing them.",
+  "version": "1.0.4",
+  "authors": [
+    {
+      "name": "Reycko"
+    },
+    {
+      "name": "justjxke"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/split-large-messages"
+}

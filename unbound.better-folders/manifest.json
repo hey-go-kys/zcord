@@ -1,0 +1,29 @@
+{
+  "id": "unbound.better-folders",
+  "name": "Better Folders",
+  "description": "Collapses your other server folders when you open one, and gives closed folders a custom icon or a plain folder icon instead of server icons.",
+  "version": "1.1.2",
+  "authors": [
+    {
+      "name": "Juby210"
+    },
+    {
+      "name": "AutumnVN"
+    },
+    {
+      "name": "Nuckyz"
+    },
+    {
+      "name": "fres"
+    },
+    {
+      "name": "sadan"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/better-folders"
+}

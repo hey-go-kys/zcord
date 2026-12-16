@@ -1,0 +1,17 @@
+{
+  "id": "unbound.decor",
+  "name": "Decor",
+  "description": "Shows the custom avatar decorations people pick on Decor, in chat and on profiles.",
+  "version": "1.0.2",
+  "authors": [
+    {
+      "name": "Fiery"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/decor"
+}

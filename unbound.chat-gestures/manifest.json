@@ -1,0 +1,17 @@
+{
+  "id": "unbound.chat-gestures",
+  "name": "Chat Gestures",
+  "description": "Choose what double tap, triple tap and swipe do on a message: reply, edit, react, forward, save, copy or delete.",
+  "version": "1.1.2",
+  "authors": [
+    {
+      "name": "acquitelol"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/chat-gestures"
+}

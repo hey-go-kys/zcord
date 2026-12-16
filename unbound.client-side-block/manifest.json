@@ -1,0 +1,35 @@
+{
+  "id": "unbound.client-side-block",
+  "name": "Client Side Block",
+  "description": "Hides messages from blocked, ignored and hand-picked users, replies to them, and messages with keywords you pick, without blocking anyone on Discord.",
+  "version": "1.2.6",
+  "authors": [
+    {
+      "name": "Samwich"
+    },
+    {
+      "name": "KamiRu"
+    },
+    {
+      "name": "rushii"
+    },
+    {
+      "name": "Samu"
+    },
+    {
+      "name": "jamesbt365"
+    },
+    {
+      "name": "catcraft"
+    },
+    {
+      "name": "secp192k1"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/client-side-block"
+}

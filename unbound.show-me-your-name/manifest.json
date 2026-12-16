@@ -1,0 +1,23 @@
+{
+  "id": "unbound.show-me-your-name",
+  "name": "Show Me Your Name",
+  "description": "Display usernames next to display names, or show usernames only.",
+  "version": "1.0.6",
+  "authors": [
+    {
+      "name": "rini"
+    },
+    {
+      "name": "TheKodeToad"
+    },
+    {
+      "name": "rae"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/show-me-your-name"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "unbound.relationship-notifier",
+  "name": "Relationship Notifier",
+  "description": "Notifies you when a friend, group chat, or server removes you.",
+  "version": "1.0.4",
+  "authors": [
+    {
+      "name": "nick"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/relationship-notifier"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "unbound.fake-nitro",
+  "name": "Fake Nitro",
+  "description": "Sends locked emojis and stickers as image links, shows the ones others send as the real thing, and unlocks Nitro stream quality.",
+  "version": "1.3.3",
+  "authors": [
+    {
+      "name": "ArjixWasTaken"
+    },
+    {
+      "name": "D3SOX"
+    },
+    {
+      "name": "V"
+    },
+    {
+      "name": "fawn"
+    },
+    {
+      "name": "Captain"
+    },
+    {
+      "name": "Nuckyz"
+    },
+    {
+      "name": "AutumnVN"
+    },
+    {
+      "name": "sadan"
+    },
+    {
+      "name": "Livie"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/fake-nitro"
+}

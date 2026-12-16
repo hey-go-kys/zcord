@@ -1,0 +1,14 @@
+{
+  "id": "unbound.fix-gif-download",
+  "name": "Fix GIF Downloads",
+  "description": "Save Discord GIFs as GIF files instead of videos.",
+  "version": "1.0.7",
+  "authors": [
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/fix-gif-download"
+}

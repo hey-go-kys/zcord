@@ -1,0 +1,3 @@
+Read All Notifications is a ZCord build of an Unbound plugin.
+Original: https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/read-all-notifications
+License: GNU GPL v3 or later (https://www.gnu.org/licenses/gpl-3.0.html). Built files carry the same license.

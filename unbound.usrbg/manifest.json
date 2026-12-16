@@ -1,0 +1,26 @@
+{
+  "id": "unbound.usrbg",
+  "name": "USRBG",
+  "description": "Shows the banners people set on USRBG, so anyone can have a profile banner without Nitro.",
+  "version": "1.0.2",
+  "authors": [
+    {
+      "name": "AutumnVN"
+    },
+    {
+      "name": "katlyn"
+    },
+    {
+      "name": "pylix"
+    },
+    {
+      "name": "TheKodeToad"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/usrbg"
+}

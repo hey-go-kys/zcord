@@ -1,0 +1,17 @@
+{
+  "id": "unbound.userpfp",
+  "name": "UserPFP",
+  "description": "Shows the avatars people set on UserPFP, so anyone can have an animated profile picture without Nitro.",
+  "version": "1.0.2",
+  "authors": [
+    {
+      "name": "nexpid"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/userpfp"
+}

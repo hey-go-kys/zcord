@@ -1,0 +1,26 @@
+{
+  "id": "unbound.fake-profile-themes",
+  "name": "Fake Profile Themes",
+  "description": "Shows profile theme colors and profile effects hidden in bios with invisible characters, so anyone can customize their profile without Nitro.",
+  "version": "1.1.4",
+  "authors": [
+    {
+      "name": "Alyxia Sother"
+    },
+    {
+      "name": "Remty"
+    },
+    {
+      "name": "ryan"
+    },
+    {
+      "name": "シグマ siguma"
+    },
+    {
+      "name": "adrian"
+    }
+  ],
+  "main": "index.js",
+  "license": "GPL-3.0-or-later",
+  "source": "https://github.com/marioparaschiv/unbound/tree/3596266058f8bef1c434b73c54374f0bd2fe57cd/packages/plugins/fake-profile-themes"
+}

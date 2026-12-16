@@ -58,9 +58,10 @@ var en_US_default = {
 
 // zc-virtual:@unbound-app/i18n
 var import_runtime = require("@unbound-app/runtime");
-var r = (0, import_runtime.makeMessages)(en_US_default);
+var r = (0, import_runtime.makeMessages)(en_US_default, "unbound.call-join-confirmation");
 var messages = r.messages;
 var format = r.format;
+var useMessages = r.useMessages;
 
 // unbound:packages/plugins/call-join-confirmation/settings.ts
 var import_schema = require("@unbound-app/settings/schema");
@@ -76,6 +77,8 @@ var settings_default = (0, import_schema.defineSettings)({
 // zc-virtual:@unbound-app/settings
 var import_runtime2 = require("@unbound-app/runtime");
 var settings = (0, import_runtime2.makeSettings)("unbound.call-join-confirmation", settings_default);
+var useSetting = (0, import_runtime2.makeUseSetting)(settings);
+var resetSettings = (0, import_runtime2.makeResetSettings)(settings);
 
 // unbound:packages/plugins/call-join-confirmation/src/patches.ts
 function channelName(channelId) {
@@ -144,4 +147,5 @@ function stop() {
 
 // zc-virtual:zc-entry:call-join-confirmation
 var import_runtime3 = require("@unbound-app/runtime");
-var SettingsPanel = (0, import_runtime3.makeSettingsPanel)(settings, settings_default, messages);
+var actions = {};
+var SettingsPanel = (0, import_runtime3.makeSettingsPanel)(settings, settings_default, messages, actions);

@@ -2,6 +2,110 @@
   "pin": "3596266058f8bef1c434b73c54374f0bd2fe57cd",
   "plugins": [
     {
+      "id": "unbound.fake-nitro",
+      "name": "Fake Nitro",
+      "version": "1.3.3",
+      "description": "Sends locked emojis and stickers as image links, shows the ones others send as the real thing, and unlocks Nitro stream quality.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.fake-nitro/manifest.json",
+      "sha256": "55327edbda99c87c1eab8f987ba2af0e371418335ccb468a3af157ca9cfb7811"
+    },
+    {
+      "id": "unbound.fake-profile-themes",
+      "name": "Fake Profile Themes",
+      "version": "1.1.4",
+      "description": "Shows profile theme colors and profile effects hidden in bios with invisible characters, so anyone can customize their profile without Nitro.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.fake-profile-themes/manifest.json",
+      "sha256": "c3add8bd0f330f43efadc8eb3819005b40541986f95f9851a3d62adf60dc521e"
+    },
+    {
+      "id": "unbound.userpfp",
+      "name": "UserPFP",
+      "version": "1.0.2",
+      "description": "Shows the avatars people set on UserPFP, so anyone can have an animated profile picture without Nitro.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.userpfp/manifest.json",
+      "sha256": "b30cb7571a426c9623edcccec83fd962d297ec8e9dbe1299923b0633e032db19"
+    },
+    {
+      "id": "unbound.usrbg",
+      "name": "USRBG",
+      "version": "1.0.2",
+      "description": "Shows the banners people set on USRBG, so anyone can have a profile banner without Nitro.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.usrbg/manifest.json",
+      "sha256": "58904b2103f749ac19206696dcc80d72acc6ceafe74b91b77bb80010562c07fc"
+    },
+    {
+      "id": "unbound.decor",
+      "name": "Decor",
+      "version": "1.0.2",
+      "description": "Shows the custom avatar decorations people pick on Decor, in chat and on profiles.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.decor/manifest.json",
+      "sha256": "d5f7b845a1cedaf5e1b5cac43b513452fdcdc974df82713ffd08c5526e3fe626"
+    },
+    {
+      "id": "unbound.always-animate",
+      "name": "Always Animate",
+      "version": "1.0.7",
+      "description": "Animates anything that can be animated: avatars, decorations, nameplates, profile effects, server icons, emojis, stickers and GIFs.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.always-animate/manifest.json",
+      "sha256": "870b9bee1207feef0b1918b6f228e7de9c9673fa0ffac6e4a762578c4f5d10c6"
+    },
+    {
+      "id": "unbound.custom-rpc",
+      "name": "Custom RPC",
+      "version": "1.0.2",
+      "description": "Shows a Rich Presence of your own on your profile: any name, text, images, timer and buttons.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.custom-rpc/manifest.json",
+      "sha256": "ca0945e1cc83dd802003f1de9aff9c6690346ca7934b6326a7489f3153ab9e71"
+    },
+    {
+      "id": "unbound.settings-theme",
+      "name": "Settings Theme",
+      "version": "1.0.4",
+      "description": "Shows your Nitro or custom app theme behind User Settings and every page in it, which Discord leaves plain.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.settings-theme/manifest.json",
+      "sha256": "069a2b24326c3cbdff580bd38d0073833a11abed11001a73c9a4f861f5cb06cd"
+    },
+    {
+      "id": "unbound.view-icons",
+      "name": "View Icons",
+      "version": "1.0.8",
+      "description": "View user avatars, banners, server icons, server banners, and group DM icons.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.view-icons/manifest.json",
+      "sha256": "589f78b7d83c2533e24ec8f806c82aa06eab857086625c5819ef33ce93a4f6d1"
+    },
+    {
+      "id": "unbound.show-hidden-things",
+      "name": "Show Hidden Things",
+      "version": "1.0.7",
+      "description": "Displays hidden and moderator-only features regardless of permissions.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.show-hidden-things/manifest.json",
+      "sha256": "c9c54dfd7feceda16fe64381c2c672288036a8d68de9c80afd4c69a108bc170e"
+    },
+    {
+      "id": "unbound.silent-typing",
+      "name": "Silent Typing",
+      "version": "1.1.7",
+      "description": "Hides that you are typing, with a toggle in the chat input to turn it on and off.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.silent-typing/manifest.json",
+      "sha256": "5b5ee05396a97bb1ffacac95d4f27a490a301e7b8e31046bdc46a666e6d11482"
+    },
+    {
+      "id": "unbound.relationship-notifier",
+      "name": "Relationship Notifier",
+      "version": "1.0.4",
+      "description": "Notifies you when a friend, group chat, or server removes you.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.relationship-notifier/manifest.json",
+      "sha256": "6488d8314058a72e645e9c1075c9a77c8a4a24e9e8cfeb6d4fbd82a879b84c43"
+    },
+    {
+      "id": "unbound.client-side-block",
+      "name": "Client Side Block",
+      "version": "1.2.6",
+      "description": "Hides messages from blocked, ignored and hand-picked users, replies to them, and messages with keywords you pick, without blocking anyone on Discord.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.client-side-block/manifest.json",
+      "sha256": "96af5f43592cb407baabbaefd8230449802e2585b21afd746a283279d16f841a"
+    },
+    {
       "id": "unbound.clear-urls",
       "name": "Clear URLs",
       "version": "1.0.7",
@@ -10,20 +114,180 @@
       "sha256": "05b66473ce3fa312397c8c41699c1164b671881ae8b061c2be568c90e6039bb5"
     },
     {
+      "id": "unbound.youtube-adblock",
+      "name": "Youtube Adblock",
+      "version": "1.0.2",
+      "description": "Blocks ads in YouTube videos played inside Discord and in the Watch Together activity, using AdGuard's YouTube ad blocker.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.youtube-adblock/manifest.json",
+      "sha256": "b683860d208ab07032b00ac601c941523e6becd93560e54c03de1dcc8ed57924"
+    },
+    {
+      "id": "unbound.fix-youtube-embeds",
+      "name": "Fix Youtube Embeds",
+      "version": "1.0.2",
+      "description": "Plays YouTube videos that are blocked from playing in Discord, such as music videos from UMG, instead of showing an error.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.fix-youtube-embeds/manifest.json",
+      "sha256": "fc59b492c3e77efac041b7df0ac889aa88fcdaff7386b5f0a26c6b848d6c02a1"
+    },
+    {
+      "id": "unbound.copy-image",
+      "name": "Copy Image",
+      "version": "1.0.2",
+      "description": "Adds Copy Image to the media viewer's share menu, which copies the picture itself as a PNG that any app can paste.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.copy-image/manifest.json",
+      "sha256": "6bcbfeb46cb5e0ac2aca0569fc5df03257e66046653f64cc8c25bbdc72805c5d"
+    },
+    {
+      "id": "unbound.fix-gif-download",
+      "name": "Fix GIF Downloads",
+      "version": "1.0.7",
+      "description": "Save Discord GIFs as GIF files instead of videos.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.fix-gif-download/manifest.json",
+      "sha256": "67b01639d342ac573081a00fc44174ea0447bb3231169a70434e8db68dc96732"
+    },
+    {
       "id": "unbound.call-join-confirmation",
       "name": "Call Join Confirmation",
       "version": "1.0.2",
       "description": "Asks before you join a voice channel or start a call, so a stray tap doesn't put you in one.",
       "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.call-join-confirmation/manifest.json",
-      "sha256": "ffe814fb39904b5ba1c14f566be9c831bf19a23e35b1d816e696213f7daa9cc5"
+      "sha256": "dcb1f6edeb300b3a2b20ca10370ba4643cb0a981aae9b528a7ec9327c27dcff1"
     },
     {
-      "id": "unbound.always-animate",
-      "name": "Always Animate",
-      "version": "1.0.7",
-      "description": "Animates anything that can be animated: avatars, decorations, nameplates, profile effects, server icons, emojis, stickers and GIFs.",
-      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.always-animate/manifest.json",
-      "sha256": "a1c69adb972ec537a9e5e96e5bb517e42b3903aca2e270bdc54b46d19a9fc8c0"
+      "id": "unbound.voice-chat-utils",
+      "name": "Voice Chat Utils",
+      "version": "1.0.3",
+      "description": "Disconnects, mutes, deafens or moves everyone in a voice channel at once, from the channel's long-press menu, when you have the permissions.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.voice-chat-utils/manifest.json",
+      "sha256": "7ead9779280a234c6c1cdda15887c312af8e49dd9cb9c29dde79769ccb9af4bf"
+    },
+    {
+      "id": "unbound.selective-call-blocking",
+      "name": "Selective Call Blocking",
+      "version": "1.0.3",
+      "description": "Stops calls from users and group DMs you pick from ringing, while their messages keep arriving.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.selective-call-blocking/manifest.json",
+      "sha256": "5994ca253a3dad59e92ac79e26d9dddf4db362feeb4ea2d7887f91077fb17c13"
+    },
+    {
+      "id": "unbound.translate",
+      "name": "Translate",
+      "version": "1.4.2",
+      "description": "Translate messages.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.translate/manifest.json",
+      "sha256": "13673ff3e0c99a6f06df0de59168cde50b3cb9b807fea11a077af15c79dd9e37"
+    },
+    {
+      "id": "unbound.multi-account",
+      "name": "Multi Account",
+      "version": "1.0.8",
+      "description": "Unlocks Discord's built-in multi-account switcher on mobile.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.multi-account/manifest.json",
+      "sha256": "e41119da57d22a207d3ae942a69f2d15c11249a2dcbdbf8bdc25356d408ea71b"
+    },
+    {
+      "id": "unbound.chat-gestures",
+      "name": "Chat Gestures",
+      "version": "1.1.2",
+      "description": "Choose what double tap, triple tap and swipe do on a message: reply, edit, react, forward, save, copy or delete.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.chat-gestures/manifest.json",
+      "sha256": "7e0afe1ab107eb6acbd516ad9ac406863ec0b07bcecfd52b45330f3be3af4258"
+    },
+    {
+      "id": "unbound.quick-delete",
+      "name": "Quick Delete",
+      "version": "1.0.1",
+      "description": "Deletes messages straight away, without the confirmation.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.quick-delete/manifest.json",
+      "sha256": "0c163bca82f5123ebd36a4b1b22ec10d7827840f7e2b181f17425ad1a8f986bf"
+    },
+    {
+      "id": "unbound.undo-send",
+      "name": "Undo Send",
+      "version": "1.0.3",
+      "description": "Holds each message you send for a few seconds, with an Undo button that puts it back in the chat input before it goes out.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.undo-send/manifest.json",
+      "sha256": "a83821b3f45ad09c41077d7f8aae88f57d5a70a4e78bc8bc3e3a2fb70e94957c"
+    },
+    {
+      "id": "unbound.no-reply-mention",
+      "name": "No Reply Mention",
+      "version": "1.1.3",
+      "description": "Disable reply mentions by default.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.no-reply-mention/manifest.json",
+      "sha256": "c35e2b539500b975998e557418b4722605e0759d66439a9b5a24b0a968cd0ab4"
+    },
+    {
+      "id": "unbound.read-all-notifications",
+      "name": "Read All Notifications",
+      "version": "1.0.4",
+      "description": "Adds a button to your server list that marks every server as read at once.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.read-all-notifications/manifest.json",
+      "sha256": "d7a86e165585cb4cdfa4b6e1e6b82426f7064f5ff9e0cac98f904fe031f694d7"
+    },
+    {
+      "id": "unbound.declutter",
+      "name": "Declutter",
+      "version": "1.0.8",
+      "description": "Hides buttons, upsells and profile decorations you never use: gift and call buttons, Quests, Nitro, avatar decorations, server tags and more.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.declutter/manifest.json",
+      "sha256": "bfe9b1a4e7d1bb7370f16c5064c04498e94f504434abe2ef39d29c01803f3d38"
+    },
+    {
+      "id": "unbound.better-folders",
+      "name": "Better Folders",
+      "version": "1.1.2",
+      "description": "Collapses your other server folders when you open one, and gives closed folders a custom icon or a plain folder icon instead of server icons.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.better-folders/manifest.json",
+      "sha256": "3f198174de1bcbf988ead27330b12a6f40a2dd6d670f85b5f1133eb84b4b8837"
+    },
+    {
+      "id": "unbound.platform-indicators",
+      "name": "Platform Indicators",
+      "version": "1.1.2",
+      "description": "Shows which platforms users are online on, such as desktop, mobile, web, console or VR, in the member list, profiles and messages.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.platform-indicators/manifest.json",
+      "sha256": "c5e655fba5b12956ba038473f08087d71e3db1dd462d0b24a371f6511a333a84"
+    },
+    {
+      "id": "unbound.permissions-viewer",
+      "name": "Permissions Viewer",
+      "version": "1.0.10",
+      "description": "View the permissions a member or channel has, and the roles of a server.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.permissions-viewer/manifest.json",
+      "sha256": "4f214ee8233c0ca90c910e43cf7a8bcc38e9e057ed0c9c7ae46c690402bb90b6"
+    },
+    {
+      "id": "unbound.split-large-messages",
+      "name": "Split Large Messages",
+      "version": "1.0.4",
+      "description": "Sends messages over the length limit as several messages instead of refusing them.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.split-large-messages/manifest.json",
+      "sha256": "eb907fd638007da299a06e86ebf84e5b90a76aa8b61567f33876c86585e4cb95"
+    },
+    {
+      "id": "unbound.edit-messages-locally",
+      "name": "Edit Messages Locally",
+      "version": "1.1.3",
+      "description": "Changes what any message says on your device only, from its long-press menu, without editing it on Discord.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.edit-messages-locally/manifest.json",
+      "sha256": "6b77c850a59e061aaa822a49417a65799c19cc3eccd64e263038b8c4abad3d8d"
+    },
+    {
+      "id": "unbound.reviewdb",
+      "name": "ReviewDB",
+      "version": "2.2.5",
+      "description": "Leave reviews on other users' profiles and see what others think of you.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.reviewdb/manifest.json",
+      "sha256": "cd55dfa5f111e87342487107e9a956b896d21aa6a8072a66416d34fa320419a9"
+    },
+    {
+      "id": "unbound.show-me-your-name",
+      "name": "Show Me Your Name",
+      "version": "1.0.6",
+      "description": "Display usernames next to display names, or show usernames only.",
+      "manifest": "https://raw.githubusercontent.com/hey-go-kys/zcord/community/unbound.show-me-your-name/manifest.json",
+      "sha256": "15dc447d4684d5bba87b590670b4840c3ff124506c29c3667c9691e013ac402a"
     }
   ]
 }
