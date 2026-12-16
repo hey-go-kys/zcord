@@ -152,8 +152,10 @@ function SettingsPage() {
 module.exports = {
   start() {
     load();
-    const Dispatcher = metro.find((m) => m && typeof m.dispatch === 'function' && typeof m.addInterceptor === 'function' && Array.isArray(m._interceptors));
     const MessageStore = metro.findByStoreName('MessageStore');
+    const isDispatcher = (m) => !!m && typeof m.dispatch === 'function' && typeof m.addInterceptor === 'function' && Array.isArray(m._interceptors);
+    // every Flux store keeps the dispatcher it listens on
+    const Dispatcher = MessageStore && isDispatcher(MessageStore._dispatcher) ? MessageStore._dispatcher : metro.find(isDispatcher);
     if (!Dispatcher || !MessageStore) {
       logger.warn('skipped: dispatcher or MessageStore not found');
       throw new Error('Discord dispatcher or MessageStore not found');
